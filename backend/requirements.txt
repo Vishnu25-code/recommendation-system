@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+faker
+python-dotenv
+pyjwt
+passlib[bcrypt]
+redis
+apscheduler
+scipy
