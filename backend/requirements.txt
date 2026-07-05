@@ -5,6 +5,7 @@ aiosqlite
 faker
 python-dotenv
 pyjwt
+python-jose[cryptography]
 passlib[bcrypt]
 redis
 apscheduler
