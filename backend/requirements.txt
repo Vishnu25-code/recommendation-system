@@ -6,6 +6,8 @@ faker
 python-dotenv
 pyjwt
 passlib[bcrypt]
+python-jose[cryptography]
 redis
 apscheduler
 scipy
+
